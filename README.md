@@ -1,5 +1,3 @@
-Santos
-
 # blockchain_work
 
 A lightweight, educational blockchain simulation built with Python and Flask. This project demonstrates the core mechanics of a decentralized ledger, including **Proof of Work (PoW)**, **RSA digital signatures**, and a **consensus algorithm** for synchronizing multiple nodes in a peer-to-peer network.
